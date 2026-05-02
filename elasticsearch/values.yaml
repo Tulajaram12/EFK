@@ -35,7 +35,12 @@ esConfig: {}
 #  log4j2.properties: |
 #    key = value
 
-createCert: true
+#REAL VALUE
+#createCert: true
+
+#CHANGED VALUE
+createCert: false
+
 
 esJvmOptions: {}
 #  processors.options: |
